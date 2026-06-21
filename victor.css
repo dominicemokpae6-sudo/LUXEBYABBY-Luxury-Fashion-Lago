@@ -1,0 +1,386 @@
+/* --- DESIGN SYSTEM & VARIABLES --- */
+        :root {
+            --bg-color: #0a0a0a;
+            --card-bg: #121212;
+            --text-primary: #ffffff;
+            --text-secondary: #a0a0a0;
+            --accent-gold: #d4af37;
+            --accent-rust: #8b4513;
+            --accent-rust-glow: rgba(139, 69, 19, 0.4);
+            --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* --- NAVBAR --- */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            background: rgba(10, 10, 10, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-icon {
+            border: 1px solid var(--accent-gold);
+            padding: 5px 8px;
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            color: var(--accent-gold);
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+
+        .logo-text {
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            color: var(--accent-rust);
+            letter-spacing: 2px;
+            font-size: 1.1rem;
+        }
+
+        .shop-now-btn {
+            background: var(--accent-rust);
+            color: white;
+            padding: 10px 24px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: var(--transition-smooth);
+            box-shadow: 0 4px 15px var(--accent-rust-glow);
+        }
+
+        .shop-now-btn:hover {
+            background: var(--accent-gold);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 120px 20px 60px 20px;
+            position: relative;
+            background: radial-gradient(circle at center, #1a0f0a 0%, var(--bg-color) 70%);
+        }
+
+        /* Ambient Glow Backdrops */
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: var(--accent-rust);
+            filter: blur(150px);
+            opacity: 0.2;
+            top: 25%;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+        }
+
+        .brand-badge {
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--accent-gold);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            padding: 6px 16px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-bottom: 30px;
+            background: rgba(212, 175, 55, 0.05);
+            animation: fadeIn 1s ease;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: 25px;
+            animation: slideUp 1s ease;
+        }
+
+        .hero-title span {
+            font-style: italic;
+            color: var(--accent-rust);
+            display: block;
+            font-weight: 700;
+            text-shadow: 0 0 20px var(--accent-rust-glow);
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto 40px auto;
+            font-weight: 300;
+            animation: slideUp 1.2s ease;
+        }
+
+        .social-proof {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .stars {
+            color: var(--accent-gold);
+            letter-spacing: 2px;
+            font-size: 1.2rem;
+        }
+
+        .proof-text {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            letter-spacing: 1px;
+        }
+
+        /* --- COLLECTION SECTION --- */
+        .collection {
+            padding: 100px 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            margin-bottom: 60px;
+        }
+
+        .section-tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--accent-gold);
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+        }
+
+        .section-title span {
+            font-style: italic;
+            color: var(--accent-rust);
+        }
+
+        .section-subtitle {
+            color: var(--text-secondary);
+            margin-top: 15px;
+            font-weight: 300;
+            max-width: 500px;
+        }
+
+        /* Grid System */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        /* Premium Product Cards */
+        .product-card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            transition: var(--transition-smooth);
+            position: relative;
+            opacity: 0;
+            transform: translateY(40px);
+        }
+
+        .product-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            border-color: rgba(214, 175, 55, 0.2);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .image-container {
+            width: 100%;
+            height: 380px;
+            background: #1a1a1a;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Dynamic Placeholder Graphics acting as high-end items */
+        .item-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: ;
+            justify-content: center;
+            background-size: cover;
+            background-position: center;
+            transition: var(--transition-smooth);
+        }
+
+        .product-card:hover .item-placeholder {
+            transform: scale(1.06);
+        }
+
+        .product-info {
+            padding: 20px;
+            background: linear-gradient(to top, #0a0a0a, var(--card-bg));
+        }
+
+        .product-title {
+            font-family: 'Playfair Display', serif;
+            display: flex;
+            justify-content: center;
+            color:  white;
+            align-items: center;
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- REVIEWS SECTION --- */
+        .reviews-section {
+            padding: 100px 5%;
+            background: linear-gradient(to bottom, var(--bg-color), #110b07, var(--bg-color));
+            text-align: center;
+        }
+
+        .reviews-container {
+            max-width: 1000px;
+            margin: 50px auto 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .review-card {
+            background: rgba(18, 18, 18, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            padding: 35px;
+            border-radius: 8px;
+            text-align: left;
+            backdrop-filter: blur(5px);
+            transition: var(--transition-smooth);
+        }
+
+        .review-card:hover {
+            border-color: var(--accent-rust);
+            transform: scale(1.02);
+        }
+
+        .review-text {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.1rem;
+            margin: 15px 0;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.6;
+        }
+
+        .client-name {
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--accent-gold);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .client-name::before {
+            content: '';
+            width: 15px;
+            height: 1px;
+            background: var(--accent-gold);
+            display: inline-block;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            padding: 40px 5%;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            letter-spacing: 1px;
+        }
+
+        /* --- ANIMATIONS --- */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* --- RESPONSIVE DESIGN --- */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            .section-title {
+                font-size: 2.2rem;
+            }
+            .product-grid {
+                grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            }
+        }

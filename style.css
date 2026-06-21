@@ -1,0 +1,258 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d; /* Dark luxury background from Image 3 */
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    padding-bottom: 50px;
+}
+
+/* Navbar Style */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #0d0d0d;
+    border-bottom: 1px solid #222;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-box {
+    border: 1px solid #b3843b;
+    color: #b3843b;
+    padding: 4px 8px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.brand-name {
+    color: #b3843b;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 18px;
+}
+
+.nav-shop-btn {
+    background-color: #964b00; /* Rich brown from Image 3 button */
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.nav-shop-btn:hover {
+    background-color: #b35900;
+}
+
+/* Product Layout Setup */
+.product-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 0 20px;
+}
+
+@media (max-width: 768px) {
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Left Side: Image Layout */
+.product-image-section {
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #292929;
+}
+
+.product-image {
+    max-width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+.badge-container {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    display: flex;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.badge {
+    padding: 4px 8px;
+    border-radius: 3px;
+}
+
+.badge.official {
+    background-color: #1d70b8;
+    color: white;
+}
+
+.badge.anniversary {
+    background-color: #e0f2fe;
+    color: #0369a1;
+}
+
+/* Right Side: Details Styling */
+.category-tag {
+    color: #b3843b;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.product-title {
+    font-family: 'Playfair Display', serif; /* Elegant Serif style from Image 3 */
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+/* Italics accent matching "Dress Like Royalty" */
+.product-title::after {
+    content: " For Lagos Women";
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: #b3843b; 
+}
+
+.rating-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.stars {
+    color: #ffbc0b;
+    font-size: 18px;
+}
+
+.rating-text {
+    color: #a3a3a3;
+    font-size: 14px;
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: #292929;
+    margin-bottom: 20px;
+}
+
+/* Pricing Section */
+.price-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.current-price {
+    font-size: 28px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.original-price {
+    font-size: 18px;
+    color: #737373;
+    text-decoration: line-through;
+}
+
+.discount-tag {
+    background-color: #fef2f2;
+    color: #dc2626;
+    padding: 2px 6px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 3px;
+}
+
+.stock-status {
+    color: #22c55e;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.shipping-info {
+    color: #a3a3a3;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+/* Add to Cart and Call Actions */
+.action-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.call-btn {
+    background: transparent;
+    border: 1px solid #b3843b;
+    color: #b3843b;
+    width: 55px;
+    height: 55px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.call-btn:hover {
+    background-color: #b3843b;
+    color: #000;
+}
+
+.add-to-cart-btn {
+    flex: 1;
+    background-color: #f19122; /* E-commerce vibrant orange action button */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: background 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #d97706;
+}

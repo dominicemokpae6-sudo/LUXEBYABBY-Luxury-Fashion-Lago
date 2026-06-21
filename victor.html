@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXEBYABBY | Luxury Fashion Lagos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="victor.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <span class="logo-icon">LBA</span>
+            <span class="logo-text">LUXEBYABBY</span>
+        </div>
+        <a href="#" class="shop-now-btn">Shop Now</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="brand-badge">✨ Fashion . Luxury</div>
+            <h1 class="hero-title">
+                Where Lagos Women
+                <span>Dress Like Royalty</span>
+            </h1>
+            <p class="hero-subtitle">
+                Curated designer dresses, bags and slides — handpicked by Abby for the woman who knows her worth.
+            </p>
+            
+            <div class="social-proof">
+                <div class="stars">★★★★★</div>
+                <div class="proof-text">4.9 · Loved by 500+ Lagos women</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="collection">
+        <div class="section-header">
+            <span class="section-tag">The Collection</span>
+            <h2 class="section-title">Pieces that <span>turn heads</span></h2>
+            <p class="section-subtitle">From signature gold clutches to flowing maxis — every piece is hand-selected.</p>
+        </div>
+<a href="missgal.html">
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="image-container">
+                    <div class="item-placeholder" scr="channel.jpg"><img src="green.jpg" alt=""></div>
+              
+                </div>
+                  </a>
+                <div class="product-info">
+                   
+                    <h2 class="product-title">MISS GAIL BAG </h2>
+                    
+                </div>
+            </div>
+
+<a href="Longbelt.html">
+            <div class="product-card">
+                <div class="image-container">
+                    <div class="item-placeholder" 
+                    ><img src="woman.jpg" alt=""></div>
+                </div>
+                </a>
+                <div class="product-info">
+                    <h3 class="product-title">LONG BELTED DRESS
+</h3>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <div class="item-placeholder" ><img src="black.jpg" alt=""></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Buttercup Ruffle Mini</h3>
+                </div>
+            </div>
+<a href="Hermes.html">
+            <div class="product-card">
+                <div class="image-container">
+                    <div class="item-placeholder" ><img src="Hermes slippers.jpg" alt=""></div>
+                </div>
+                </a>
+                <div class="product-info">
+                    <h3 class="product-title">HERMES SLIPPERS </h3>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-container">
+                    <div class="item-placeholder" ><img src="yellow.jpg" alt=""></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Sexy Long Dress</h3>
+                </div>
+            </div>
+<a href="Perdo.html">
+            <div class="product-card">
+                <div class="image-container">
+                    <div class="item-placeholder" ><img src="bags.jpg" alt=""></div>
+                </div>
+                </a>
+                <div class="product-info">
+                    <h3 class="product-title">Pedro Bag </h3>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="reviews-section">
+        <span class="section-tag">What Clients Say</span>
+        <h2 class="section-title">Reviews <span>that glow</span></h2>
+
+        <div class="reviews-container">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Abby has the BEST taste in Lagos. My gold bag gets compliments everywhere I go."</p>
+                <span class="client-name">Tomi A.</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Quality is unreal for the price. Dresses fit like they were tailored for me."</p>
+                <span class="client-name">Chioma O.</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Fast delivery, original designer pieces. LuxeByAbby is my go-to forever."</p>
+                <span class="client-name">Funmi B.</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 LUXEBYABBY. All Rights Reserved. Curated Luxury Fashion, Lagos.</p>
+    </footer>
+
+    <script>
+        // --- IMPROVEMENT: Scroll Animation Trigger ---
+        // Automatically animates elements seamlessly as you scroll down the page
+        const observerOptions = {
+            root: null,
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    // Stop observing once visible to maintain performance
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Target all product cards for the entry animation sequence
+        document.querySelectorAll('.product-card').forEach((card, index) => {
+            // Add a slight stagger effect based on index
+            card.style.transitionDelay = `${index * 0.05}s`;
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
